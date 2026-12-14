@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "release": {
+    "tag": "v2.19.0-rc.1",
+    "source_sha": "549cb7b6b375839f5ed232589f9b8b35c4e9e3bb",
+    "source_sha_date": "",
+    "platforms": [
+      "linux-x86_64"
+    ]
+  },
+  "handoff": {
+    "name": "jibril-v2.19.0-rc.1-linux-x86_64.handoff.tar.gz"
+  },
+  "subjects": [
+    {
+      "name": "jibril",
+      "sha256": "9419be094276d29265d65dbeb363e01c9f3da15a887ba522974f7d3be31820fb"
+    },
+    {
+      "name": "jibril-checksums.txt",
+      "sha256": "38d4b72a18e772be088b6a65689b4edbb86578736b8c886b3a63f0e56939b428"
+    }
+  ]
+}
